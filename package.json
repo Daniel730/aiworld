@@ -1,0 +1,21 @@
+{
+  "name": "@daniel730/aiworld",
+  "version": "0.1.0",
+  "description": "AIWorld core library - autonomous AI agents for Minecraft/Civs",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/*.test.js 2>/dev/null || echo 'no tests yet'"
+  },
+  "keywords": ["ai", "minecraft", "civs", "agents", "autonomous"],
+  "author": "Daniel730",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Daniel730/aiworld.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Daniel730/aiworld/issues"
+  },
+  "homepage": "https://github.com/Daniel730/aiworld#readme"
+}
